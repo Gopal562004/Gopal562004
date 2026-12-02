@@ -1,127 +1,175 @@
+<!-- ============================================================ -->
+<!--   GOPAL GAWAS — SYSTEM ARCHITECT PROFILE (GITHUB README)     -->
+<!-- ============================================================ -->
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0C447C,100:1D9E75&height=200&section=header&text=Gopal%20Gawas&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20MERN%20%C2%B7%20Cloud&descAlignY=58&descSize=18&animation=fadeIn" />
+<!-- Animated Minimalist Wave & Header -->
+<a href="https://gopalgawas.online">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:0d1117&height=180&section=header&text=Gopal%20Gawas&fontSize=46&fontColor=e6edf3&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20System%20Architect%20%C2%B7%20Creative%20Coder&descSize=16&descAlignY=62&descColor=8b949e&animation=fadeIn" width="100%" alt="Gopal Gawas Header" />
+</a>
 
-<br/>
+<!-- Animated Typing Terminal Subtitle -->
+<a href="https://gopalgawas.online">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1000&color=58A6FF&center=true&vCenter=true&width=620&lines=%3E+initializing+system_specs...+%5BOK%5D;%3E+architecting+scalable+MERN+%26+Next.js+systems;%3E+currently+%40+Ascii+India+Pvt+Ltd+%E2%80%94+Full+Stack+Dev;%3E+status%3A+online+%7C+Mumbai%2C+India+%5BGMT%2B5%3A30%5D" alt="Typing SVG" />
+</a>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=2800&pause=1200&color=00C4FF&center=true&vCenter=true&width=520&lines=Building+scalable+MERN+applications+%F0%9F%9A%80;Deploying+on+AWS+%C2%B7+Vercel+%C2%B7+Render+%E2%98%81%EF%B8%8F;Solving+problems+on+LeetCode+%F0%9F%A7%A0;Exploring+system+design+%26+DevOps+%F0%9F%8F%97" alt="Typing SVG" />
+<br />
 
-<br/><br/>
+<!-- Minimalist Action Pills -->
+<p>
+  <a href="https://gopalgawas.online">
+    <img src="https://img.shields.io/badge/PORTFOLIO-gopalgawas.online-0d1117?style=for-the-badge&logo=vercel&logoColor=58A6FF&labelColor=161b22" alt="Portfolio" />
+  </a>
+  <a href="https://drive.google.com/file/d/17HvXd4wa6CF2A2pn_CSoU0ozENX2egTd/view">
+    <img src="https://img.shields.io/badge/RESUME-View%20PDF-0d1117?style=for-the-badge&logo=readthedocs&logoColor=3FB950&labelColor=161b22" alt="Resume" />
+  </a>
+  <a href="https://www.linkedin.com/in/gopal-gawas-421a74275">
+    <img src="https://img.shields.io/badge/LINKEDIN-Connect-0d1117?style=for-the-badge&logo=linkedin&logoColor=58A6FF&labelColor=161b22" alt="LinkedIn" />
+  </a>
+  <a href="mailto:gopalgawas2004@gmail.com">
+    <img src="https://img.shields.io/badge/PING-Email%20Me-0d1117?style=for-the-badge&logo=gmail&logoColor=F78166&labelColor=161b22" alt="Email" />
+  </a>
+</p>
 
-[![Email](https://img.shields.io/badge/-gopalgawas2004@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:gopalgawas2004@gmail.com)
-[![Portfolio](https://img.shields.io/badge/-Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://portfolio-ten-flame-41.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/-Gopal%20Gawas-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/gopal-gawas-421a74275)
-[![LeetCode](https://img.shields.io/badge/-Gopal__Gawas-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/Gopal_Gawas/)
-[![GitHub](https://img.shields.io/badge/-Gopal562004-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Gopal562004)
-
-![Profile Views](https://komarev.com/ghpvc/?username=Gopal562004&label=Profile+Views&color=00C4FF&style=flat-square)
+<!-- Live Profile Telemetry -->
+<p>
+  <img src="https://komarev.com/ghpvc/?username=Gopal562004&label=NODES%20VISITED&color=0d1117&style=flat-square" alt="Profile Views" />
+  <img src="https://img.shields.io/badge/UPTIME-100%25-3FB950?style=flat-square&labelColor=0d1117" alt="Uptime" />
+  <img src="https://img.shields.io/badge/RESPONSE%20TTL-24H-58A6FF?style=flat-square&labelColor=0d1117" alt="Response TTL" />
+</p>
 
 </div>
 
-<br/>
-
 ---
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0C447C,100:1D9E75&height=2&section=header" />
+### `01 // SYSTEM_SPECS`
 
-```javascript
+```ts
 const gopal = {
-  location  : "Mumbai, Maharashtra 🇮🇳",
-  role      : "Full-Stack Developer (MERN)",
-  strengths : ["Scalable systems", "Clean architecture", "Developer Experience"],
-  learning  : ["System Design", "DevOps", "High-performance backends"],
-  contact   : "gopalgawas2004@gmail.com",
-  fun_fact  : "I love refactoring old code to be cleaner & faster ⚡"
+  location: "Mumbai, India [GMT+5:30]",
+  role: "Full-Stack Developer & System Architect",
+  current: "Full Stack Developer @ Ascii India Pvt Ltd",
+  focus: ["Scalable Backends", "API Observability", "AI-Driven Workflows", "Clean DX"],
+  philosophy: "I do not just write code; I architect solutions.",
+  ping: "gopalgawas2004@gmail.com"
 };
 ```
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0C447C,100:1D9E75&height=2&section=header" />
+---
 
-<br/>
-
-## 🛠 Tech Stack
+### `02 // DEPENDENCIES & MODULES`
 
 <div align="center">
 
-### Languages
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
+**Languages & Core**
+<br />
+<img src="https://skillicons.dev/icons?i=c,cpp,js,ts,py,html,css&theme=dark" alt="Languages" />
 
-### Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+<br /><br />
 
-### Backend
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge&logo=fastapi&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+**Frontend & UI Systems**
+<br />
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap&theme=dark" alt="Frontend" />
 
-### Databases
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+<br /><br />
 
-### Cloud & DevOps
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white)
-
-### Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+**Backend, Databases & Cloud**
+<br />
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,mysql,prisma,firebase,aws,docker,git,github,vercel&theme=dark" alt="Backend & Cloud" />
 
 </div>
 
-<br/>
+---
+
+### `03 // EXECUTABLES` *(Click to inspect)*
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><code>01.</code> <a href="https://www.lognexis.online/">LogNexis</a> — API Observability</h4>
+      <p><sub><code>React.js</code> · <code>Node.js</code> · <code>MongoDB</code> · <code>Python</code></sub></p>
+      <p>Intelligent API observability platform with real-time log streaming, Real User Monitoring (RUM), integrated DB explorer, and ML-powered anomaly detection.</p>
+      <a href="https://www.lognexis.online/"><code>[Init Sequence →]</code></a>
+    </td>
+    <td width="50%" valign="top">
+      <h4><code>02.</code> Gradify — AI Career Coach</h4>
+      <p><sub><code>Next.js</code> · <code>Prisma</code> · <code>NeonDB</code> · <code>Gemini AI</code></sub></p>
+      <p>AI career platform delivering industry insights, quiz-based career mapping, personalized roadmaps, interview prep, resume/cover-letter generation, and bulk emailing.</p>
+      <a href="https://github.com/Gopal562004"><code>[Inspect Repo →]</code></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><code>03.</code> Sangam — Alumni Management</h4>
+      <p><sub><code>React</code> · <code>Node.js</code> · <code>MongoDB</code> · <code>RBAC</code></sub></p>
+      <p>Centralized institute-level alumni ecosystem supporting mentorship programs, 1:1 mentor interactions, event management, donations, and job discovery.</p>
+      <a href="https://github.com/Gopal562004"><code>[Inspect Repo →]</code></a>
+    </td>
+    <td width="50%" valign="top">
+      <h4><code>04–08.</code> Extended Executables</h4>
+      <p><sub><code>Full-Stack</code> · <code>Web Apps</code> · <code>Experiments</code></sub></p>
+      <p>Additional production builds & explorations: <strong>Zudio</strong>, <strong>AgriSmart</strong>, <strong>Makaan4U</strong>, <strong>CollegeQuest</strong>, and <strong>CodeVerse</strong>.</p>
+      <a href="https://gopalgawas.online"><code>[Open Portfolio →]</code></a>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 🎯 Currently Focused On
+### `04 // INTERACTIVE TERMINAL` *(Expand sections)*
+
+<details>
+<summary><strong><code>&gt; ./timeline --experience</code> — Engineering Journey (2025 – Present)</strong></summary>
+<br />
+
+| Period | Role | Organization | Impact |
+| :--- | :--- | :--- | :--- |
+| **Jul 2026 – Present** | **Full Stack Developer** | Ascii India Pvt Ltd | Architecting scalable enterprise web applications, robust REST APIs, and responsive digital solutions. |
+| **Dec 2025 – Apr 2026** | **Website Development Intern** | AI4SEE Pvt. Ltd. | Built B2B enterprise web apps with React, Next.js & Node.js; integrated APIs for AI-enabled workflows. |
+| **May 2025 – Aug 2025** | **Backend Developer Intern** | Perfectrank.in | Engineered high-concurrency exam platform APIs with rate limiting, validation, JWT auth & MongoDB indexing. |
+
+</details>
+
+<details>
+<summary><strong><code>&gt; ./specs --education --achievements</code> — Credentials & Milestones</strong></summary>
+<br />
+
+- **B.Tech in Computer Engineering** — St. John College of Engineering and Management, Palghar *(2022–2026 · CGPA: 7.5)*
+- **HSC (12th)** — VIVA College *(75%)*
+- **LeetCode** — 100+ Algorithmic Problems Solved
+- **MERN & AWS Stack Training** — Tech Ustaad & SJCEM
+- **Network Fundamentals Certification** — Infosys Springboard *(Oct 2024)*
+
+</details>
+
+---
+
+### `05 // TELEMETRY & ACTIVITY`
 
 <div align="center">
 
-| 🧱 MERN Apps | ☁️ Cloud Deploy | 🧠 DSA | 🏗 Backend Perf |
-|:---:|:---:|:---:|:---:|
-| Clean, scalable architecture | Vercel · Render · AWS | LeetCode daily grind | Caching & scale patterns |
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Gopal562004&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58A6FF&icon_color=58A6FF&text_color=c9d1d9" alt="GitHub Stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gopal562004&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58A6FF&text_color=c9d1d9" alt="Top Languages" />
+
+<br />
+
+<img src="https://streak-stats.demolab.com?user=Gopal562004&theme=github-dark-blue&hide_border=true&background=0d1117&ring=58A6FF&fire=F78166&currStreakLabel=58A6FF" alt="GitHub Streak" />
+
+<br />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Gopal562004&theme=github-compact&hide_border=true&bg_color=0d1117&color=58A6FF&line=58A6FF&point=e6edf3&area=true" width="95%" alt="Contribution Graph" />
 
 </div>
 
-<br/>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Gopal562004&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00C4FF&icon_color=1D9E75&text_color=ffffff&rank_icon=github" height="170" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Gopal562004&theme=tokyonight&hide_border=true&background=0D1117&ring=00C4FF&fire=1D9E75&currStreakLabel=00C4FF" height="170" />
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gopal562004&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00C4FF&text_color=ffffff" height="140" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Gopal562004&bg_color=0D1117&color=00C4FF&line=1D9E75&point=ffffff&hide_border=true&area=true&area_color=1D9E75" />
-
-</div>
-
-<br/>
-
 ---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1D9E75,100:0C447C&height=120&section=footer&text=code%20%C2%B7%20learn%20%C2%B7%20ship%20%C2%B7%20repeat&fontSize=16&fontColor=ffffff&fontAlignY=65&animation=fadeIn" />
+<sub><code>SYSTEM STATUS: ONLINE · OPEN TO FULL-TIME, CONTRACT & FREELANCE</code></sub>
+<br />
+<a href="mailto:gopalgawas2004@gmail.com"><code>Execute_Send(gopalgawas2004@gmail.com)</code></a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:0d1117&height=90&section=footer" width="100%" alt="Footer" />
 
 </div>
